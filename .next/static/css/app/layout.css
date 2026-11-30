@@ -1,0 +1,215 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[13].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app\\layout.tsx","import":"Bricolage_Grotesque","arguments":[{"subsets":["latin"],"variable":"--font-display"}],"variableName":"display"} ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 200 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/93a6e477e1480c92-s.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 200 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/c7e0cf6c760983e7-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 200 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/9d5a263311222317-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: 'Bricolage Grotesque Fallback';src: local("Arial");ascent-override: 88.21%;descent-override: 25.61%;line-gap-override: 0.00%;size-adjust: 105.43%
+}.__className_1243c3 {font-family: 'Bricolage Grotesque', 'Bricolage Grotesque Fallback';font-style: normal
+}.__variable_1243c3 {--font-display: 'Bricolage Grotesque', 'Bricolage Grotesque Fallback'
+}
+
+/*!*******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[13].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app\\layout.tsx","import":"Figtree","arguments":[{"subsets":["latin"],"variable":"--font-body"}],"variableName":"body"} ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* latin-ext */
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(/_next/static/media/d9fef5bf2f64cf9a-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(/_next/static/media/de42cfb9a3b980ae-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: 'Figtree Fallback';src: local("Arial");ascent-override: 94.32%;descent-override: 24.82%;line-gap-override: 0.00%;size-adjust: 100.72%
+}.__className_e2cc43 {font-family: 'Figtree', 'Figtree Fallback';font-style: normal
+}.__variable_e2cc43 {--font-body: 'Figtree', 'Figtree Fallback'
+}
+
+/*!*************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[3]!./app/globals.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************/
+:root {
+  --paper: #eef3f1; --card: #fff; --ink: #0f2a3d; --muted: #5d7280; --line: #d9e3e0;
+  --brand: #0d7a78; --brand-dark: #0a4f56; --brand-soft: #d8efec;
+  --gold: #e5a82c; --ok: #2b8a57; --ok-soft: #dcf2e5; --bad: #c4443d; --bad-soft: #fbe3e1;
+  --radius: 18px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #0c1a24; --card: #132632; --ink: #e8f1ef; --muted: #8fa6b2; --line: #22404f;
+    --brand: #3cc2bd; --brand-dark: #07262d; --brand-soft: #173a40; --ok-soft: #173a2a; --bad-soft: #432324; }
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font-body), system-ui, sans-serif; line-height: 1.45; }
+h1, h2, h3 { font-family: var(--font-display), system-ui, sans-serif; letter-spacing: -0.01em; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.shell { max-width: 520px; margin: 0 auto; min-height: 100dvh; }
+.header { position: -webkit-sticky; position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px; padding: 14px 16px;
+  background: var(--brand-dark); color: #fff; }
+.header h1 { font-size: 1.15rem; line-height: 1.1; }
+.header small { opacity: .7; font-size: .8rem; }
+.header .grow { flex: 1 1; min-width: 0; }
+.icon-btn { background: rgba(255,255,255,.12); border: 0; border-radius: 12px; width: 40px; height: 40px; color: #fff; font-size: 1.15rem; }
+.page { padding: 16px; display: grid; grid-gap: 14px; gap: 14px; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.card h2 { font-size: 1.05rem; margin-bottom: 4px; }
+.card .hint { color: var(--muted); font-size: .9rem; }
+.empty { color: var(--muted); font-style: italic; padding: 10px 0; }
+.hero { background: var(--brand-dark); color: #fff; border-radius: 26px; padding: 22px; }
+.hero h2 { font-size: 1.7rem; }
+.hero .stats { display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 8px; gap: 8px; margin-top: 18px; }
+.stat { background: rgba(255,255,255,.1); border-radius: 14px; padding: 10px 12px; }
+.stat b { display: block; font-size: 1.4rem; font-family: var(--font-display); }
+.stat span { font-size: .8rem; opacity: .75; }
+.badge { display: inline-block; border-radius: 999px; padding: 3px 10px; font-size: .78rem; font-weight: 600; background: var(--ok-soft); color: var(--ok); }
+.badge.off { background: var(--line); color: var(--muted); }
+
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; }
+.chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 8px 16px; white-space: nowrap; font-weight: 600; }
+.chip[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
+.input { width: 100%; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 14px; padding: 12px 14px; font: inherit; }
+
+.row { display: flex; align-items: center; gap: 12px; padding: 10px 0; }
+.row + .row { border-top: 1px solid var(--line); }
+.row .grow { flex: 1 1; min-width: 0; }
+.row small { color: var(--muted); }
+.avatar { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-weight: 700;
+  background: var(--brand-soft); color: var(--brand); flex: none; }
+.pill-btn { border: 1.5px solid var(--brand); color: var(--brand); background: transparent; border-radius: 999px; padding: 11px; width: 100%; font-weight: 700; margin-top: 10px; }
+.primary { display: block; background: var(--brand); color: #fff; border: 0; border-radius: 999px; padding: 14px; font-weight: 700; width: 100%; }
+.primary:disabled { opacity: .5; }
+.ok-btn, .no-btn { width: 40px; height: 40px; border-radius: 50%; border: 2px solid transparent; font-size: 1.05rem; }
+.ok-btn { background: var(--ok-soft); color: var(--ok); }
+.no-btn { background: var(--bad-soft); color: var(--bad); }
+.ok-btn[aria-pressed="true"] { background: var(--ok); color: #fff; }
+.no-btn[aria-pressed="true"] { background: var(--bad); color: #fff; }
+
+.bar { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--gold); }
+.kv { display: flex; justify-content: space-between; padding: 8px 0; }
+.kv span { color: var(--muted); }
+.kv b { font-weight: 600; }
+
+.scrim { position: fixed; inset: 0; background: rgba(5,20,28,.55); z-index: 30; display: grid; }
+.drawer { width: min(300px, 84vw); background: var(--brand-dark); color: #fff; padding: 20px 14px; overflow-y: auto; }
+.drawer a { display: block; padding: 12px; border-radius: 12px; }
+.drawer a[aria-current="page"] { background: var(--brand); }
+.modal-wrap { place-items: center; padding: 16px; }
+.modal { background: var(--card); border-radius: 22px; padding: 22px; width: 100%; max-width: 420px; display: grid; grid-gap: 12px; gap: 12px; }
+.modal label { font-weight: 600; font-size: .9rem; }
+.ghost { background: transparent; border: 0; padding: 10px; font-weight: 600; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .bar i { transition: width .4s ease; } }
+
+.field { display: grid; grid-gap: 6px; gap: 6px; font-weight: 600; font-size: .9rem; }
+.field > span { color: var(--muted); }
+.form { display: grid; grid-gap: 14px; gap: 14px; }
+.err { color: var(--bad); font-weight: 600; font-size: .9rem; }
+.login { padding: 16px; display: grid; grid-gap: 14px; gap: 14px; align-content: center; min-height: 100dvh; }
+.hero h1 { font-size: 1.9rem; }
+.x-btn { background: transparent; border: 0; color: var(--bad); font-size: 1.1rem; padding: 8px; }
+.adder { display: grid; grid-gap: 12px; gap: 12px; border: 1px dashed var(--line); border-radius: 14px; padding: 14px; margin-top: 10px; }
+.switch { width: 44px; height: 24px; accent-color: var(--brand); flex: none; }
+.pill-btn:disabled { opacity: .45; }
+a.pill-btn { display: block; text-align: center; }
+.btns { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 10px; gap: 10px; }
+.btns .pill-btn, .btns .primary { margin-top: 0; }
+.filters { display: grid; grid-gap: 10px; gap: 10px; }
+/* Exibir somente em celulares */
+.shell {
+  display: none;
+}
+
+@media screen and (max-width: 531px) {
+  .shell {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    min-height: 100dvh;
+  }
+}
+
+/* Aviso para computadores e tablets */
+.desktop-warning {
+  display: none;
+}
+
+@media screen and (min-width: 532px) {
+  .shell {
+    display: none;
+  }
+
+  .desktop-warning {
+    display: flex;
+    min-height: 100dvh;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: var(--paper);
+  }
+
+  .warning-card {
+    max-width: 420px;
+    width: 100%;
+    padding: 35px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  }
+
+  .warning-card h2 {
+    color: var(--brand);
+    margin-bottom: 14px;
+    font-size: 1.5rem;
+  }
+
+  .warning-card p {
+    color: var(--ink);
+    margin-bottom: 12px;
+  }
+
+  .warning-card span {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+}
